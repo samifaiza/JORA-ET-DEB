@@ -53,6 +53,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.moderneisolation.fr/blog/maprimerenov-isolation-guide-2026.html</loc>
+    <lastmod>2026-07-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.moderneisolation.fr/realisations.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -121,6 +127,81 @@
     <loc>https://www.moderneisolation.fr/services/renovation-de-maison.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.moderneisolation.fr/secteurs/marseille.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.moderneisolation.fr/secteurs/isolation-marseille.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.moderneisolation.fr/secteurs/peinture-marseille.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.moderneisolation.fr/secteurs/salon-de-provence.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.moderneisolation.fr/secteurs/isolation-salon-de-provence.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.moderneisolation.fr/secteurs/peinture-salon-de-provence.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.moderneisolation.fr/secteurs/martigues.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.moderneisolation.fr/secteurs/isolation-martigues.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.moderneisolation.fr/secteurs/peinture-martigues.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.moderneisolation.fr/secteurs/vitrolles.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.moderneisolation.fr/secteurs/isolation-vitrolles.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.moderneisolation.fr/secteurs/peinture-vitrolles.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.moderneisolation.fr/secteurs/istres.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.moderneisolation.fr/secteurs/isolation-istres.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.moderneisolation.fr/secteurs/peinture-istres.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.moderneisolation.fr/mentions-legales.html</loc>

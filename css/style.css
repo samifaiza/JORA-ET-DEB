@@ -547,6 +547,8 @@ html.is-pro .audience-pro-block { display: block !important; }
   display: flex; align-items: center; gap: 10px;
 }
 .city-list li::before { content: ''; flex-shrink: 0; width: 5px; height: 5px; border-radius: 50%; background: var(--color-accent); }
+.city-list a { text-underline-offset: 3px; transition: color 0.15s ease; }
+.city-list a:hover, .city-list a:focus-visible { color: var(--color-accent-text); text-decoration: underline; }
 .zone-humor { margin-top: 22px; font-style: italic; color: var(--color-text-light); font-size: 0.92rem; }
 .map-embed { position: relative; min-height: 320px; }
 .map-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
